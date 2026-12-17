@@ -1,0 +1,38 @@
+{
+  "Diabetes": {
+    "auc_roc": 0.9906,
+    "auprc": 98.9,
+    "accuracy": 94.8,
+    "sensitivity": 95.9,
+    "specificity": 93.8,
+    "precision": 92.9,
+    "f1": 0.944,
+    "threshold": 0.511,
+    "positive_rate": 45.9,
+    "n_features": 59
+  },
+  "Hypertension": {
+    "auc_roc": 0.9547,
+    "auprc": 98.7,
+    "accuracy": 86.6,
+    "sensitivity": 85.6,
+    "specificity": 90.6,
+    "precision": 97.2,
+    "f1": 0.91,
+    "threshold": 0.589,
+    "positive_rate": 79.2,
+    "n_features": 50
+  },
+  "CKD": {
+    "auc_roc": 0.9872,
+    "auprc": 97.6,
+    "accuracy": 94.6,
+    "sensitivity": 94.6,
+    "specificity": 94.6,
+    "precision": 90.1,
+    "f1": 0.923,
+    "threshold": 0.585,
+    "positive_rate": 34.2,
+    "n_features": 55
+  }
+}

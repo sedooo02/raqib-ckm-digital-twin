@@ -1,0 +1,87 @@
+{
+  "all_results": {
+    "Logistic Regression": {
+      "threshold": 0.38,
+      "auc": 0.9033,
+      "f1": 0.6745,
+      "sensitivity": 0.8559,
+      "specificity": 0.7893,
+      "precision": 0.5565,
+      "accuracy": 0.805
+    },
+    "Random Forest": {
+      "threshold": 0.5,
+      "auc": 0.9321,
+      "f1": 0.7372,
+      "sensitivity": 0.7606,
+      "specificity": 0.9064,
+      "precision": 0.7151,
+      "accuracy": 0.872
+    },
+    "XGBoost": {
+      "threshold": 0.43,
+      "auc": 0.9577,
+      "f1": 0.7941,
+      "sensitivity": 0.7966,
+      "specificity": 0.9352,
+      "precision": 0.7916,
+      "accuracy": 0.9025
+    },
+    "LightGBM": {
+      "threshold": 0.45,
+      "auc": 0.9565,
+      "f1": 0.7935,
+      "sensitivity": 0.7818,
+      "specificity": 0.9418,
+      "precision": 0.8057,
+      "accuracy": 0.904
+    },
+    "CatBoost": {
+      "threshold": 0.47,
+      "auc": 0.9567,
+      "f1": 0.7911,
+      "sensitivity": 0.7542,
+      "specificity": 0.9529,
+      "precision": 0.8318,
+      "accuracy": 0.906
+    }
+  },
+  "xgb_stages": {
+    "baseline": {
+      "threshold": 0.5,
+      "auc": 0.9583,
+      "f1": 0.7887,
+      "sensitivity": 0.8263,
+      "specificity": 0.9169,
+      "precision": 0.7544,
+      "accuracy": 0.8955
+    },
+    "threshold_tuned": {
+      "threshold": 0.56,
+      "auc": 0.9583,
+      "f1": 0.7928,
+      "sensitivity": 0.7987,
+      "specificity": 0.9332,
+      "precision": 0.7871,
+      "accuracy": 0.9015
+    },
+    "smote": {
+      "threshold": 0.5,
+      "auc": 0.9577,
+      "f1": 0.8027,
+      "sensitivity": 0.7669,
+      "specificity": 0.9555,
+      "precision": 0.8419,
+      "accuracy": 0.911
+    },
+    "smote_threshold": {
+      "threshold": 0.43,
+      "auc": 0.9577,
+      "f1": 0.7941,
+      "sensitivity": 0.7966,
+      "specificity": 0.9352,
+      "precision": 0.7916,
+      "accuracy": 0.9025
+    }
+  }
+}

@@ -1,0 +1,48 @@
+# =====================================================================
+# STRICT PHYSIONET / MIMIC-IV DATA GOVERNANCE — NEVER COMMIT PATIENT DATA
+# =====================================================================
+mimic_*.csv
+*timeseries*.csv
+*medications*.csv
+*cafemed_triplets*.csv
+*cafemed_bridge*.csv
+*cox_full_cohort*.csv
+*cox_mortality_data*.csv
+*stay_outtimes*.csv
+*bquxjob*.csv
+*ehr_data*.csv
+*diabtic*.csv
+patient_scenarios*.csv
+patient_driver_reports.json
+hadm_ids_sample.txt
+
+# External Multi-GB Pharmacological Dumps
+TWOSIDES.csv
+drug-DDI.csv
+ndc2atc_level4.csv
+
+# Serialized Patient Sequences & Large Trained Weights
+*.pkl
+*.pt
+*.pth
+*.npy
+*.zip
+
+# Secrets & Credentials
+.env
+*.key
+*.pem
+*credentials*.json
+*service_account*.json
+
+# Python & IDE Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+catboost_info/
+.DS_Store
+Thumbs.db
+~$*.docx

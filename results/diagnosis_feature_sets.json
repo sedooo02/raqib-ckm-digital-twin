@@ -1,0 +1,34 @@
+{
+  "target_has_diabetes": [
+    "has_diabetes",
+    "lab_hba1c",
+    "vital_blood_glucose",
+    "on_insulin",
+    "on_oral_hypoglycemic"
+  ],
+  "target_has_hypertension": [
+    "has_hypertension",
+    "vital_sbp",
+    "vital_dbp",
+    "sbp_mean",
+    "sbp_std",
+    "sbp_slope",
+    "dbp_mean",
+    "dbp_std",
+    "dbp_slope",
+    "map",
+    "map_trend",
+    "pulse_pressure",
+    "on_ace_arb"
+  ],
+  "target_has_ckd": [
+    "has_ckd",
+    "calc_egfr",
+    "lab_creatinine",
+    "lab_bun",
+    "egfr_stage",
+    "renal_composite",
+    "on_dialysis",
+    "age_ckd_interaction"
+  ]
+}

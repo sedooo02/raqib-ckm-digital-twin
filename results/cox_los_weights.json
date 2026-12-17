@@ -1,0 +1,301 @@
+{
+  "method": "Univariate Cox regression, outcome=ICU LOS (time-to-discharge), event=1 for all",
+  "interpretation": "HR < 1 = longer stay = more severe = positive CRS weight. HR > 1 = shorter stay = removed.",
+  "n_patients": 8650,
+  "lab_weights": {
+    "dev_creatinine": {
+      "HR": 0.8078,
+      "p": 0.0,
+      "raw_weight": 0.1922,
+      "norm_weight": 0.1167
+    },
+    "dev_bun": {
+      "HR": 0.7347,
+      "p": 0.0,
+      "raw_weight": 0.2653,
+      "norm_weight": 0.1611
+    },
+    "dev_egfr": {
+      "HR": 0.923,
+      "p": 0.0084,
+      "raw_weight": 0.077,
+      "norm_weight": 0.0468
+    },
+    "dev_sodium": {
+      "HR": 0.7223,
+      "p": 0.0006,
+      "raw_weight": 0.2777,
+      "norm_weight": 0.1686
+    },
+    "dev_hemoglobin": {
+      "HR": 0.7007,
+      "p": 0.0,
+      "raw_weight": 0.2993,
+      "norm_weight": 0.1817
+    },
+    "dev_glucose": {
+      "HR": 0.854,
+      "p": 0.0004,
+      "raw_weight": 0.146,
+      "norm_weight": 0.0886
+    },
+    "dev_albumin": {
+      "HR": 0.6105,
+      "p": 0.0,
+      "raw_weight": 0.3895,
+      "norm_weight": 0.2365
+    }
+  },
+  "comorbidity_weights": {
+    "is_anemic": {
+      "HR": 0.855,
+      "p": 0.0,
+      "raw_weight": 0.145,
+      "norm_weight": 0.9034
+    },
+    "egfr_stage": {
+      "HR": 0.9845,
+      "p": 0.0216,
+      "raw_weight": 0.0155,
+      "norm_weight": 0.0966
+    }
+  },
+  "treatment_weights": {
+    "on_dialysis": {
+      "HR": 0.7074,
+      "p": 0.0,
+      "raw_weight": 0.2926,
+      "norm_weight": 0.132
+    },
+    "on_insulin": {
+      "HR": 0.7469,
+      "p": 0.0,
+      "raw_weight": 0.2531,
+      "norm_weight": 0.1142
+    },
+    "on_anticoagulant": {
+      "HR": 0.5059,
+      "p": 0.0,
+      "raw_weight": 0.4941,
+      "norm_weight": 0.2229
+    },
+    "on_beta_blocker": {
+      "HR": 0.8826,
+      "p": 0.0,
+      "raw_weight": 0.1174,
+      "norm_weight": 0.053
+    },
+    "on_diuretic": {
+      "HR": 0.7287,
+      "p": 0.0,
+      "raw_weight": 0.2713,
+      "norm_weight": 0.1224
+    },
+    "polypharmacy_norm": {
+      "HR": 0.2116,
+      "p": 0.0,
+      "raw_weight": 0.7884,
+      "norm_weight": 0.3556
+    }
+  },
+  "all_raw_results": {
+    "dev_creatinine": {
+      "HR": 0.8078,
+      "CI_lo": 0.744,
+      "CI_hi": 0.8771,
+      "p": 0.0,
+      "sig": true,
+      "direction": "longer_stay (MORE SEVERE)",
+      "crs_weight_raw": 0.1922
+    },
+    "dev_bun": {
+      "HR": 0.7347,
+      "CI_lo": 0.6852,
+      "CI_hi": 0.7878,
+      "p": 0.0,
+      "sig": true,
+      "direction": "longer_stay (MORE SEVERE)",
+      "crs_weight_raw": 0.2653
+    },
+    "dev_egfr": {
+      "HR": 0.923,
+      "CI_lo": 0.8696,
+      "CI_hi": 0.9797,
+      "p": 0.0084,
+      "sig": true,
+      "direction": "longer_stay (MORE SEVERE)",
+      "crs_weight_raw": 0.077
+    },
+    "dev_potassium": {
+      "HR": 0.7279,
+      "CI_lo": 0.4864,
+      "CI_hi": 1.0894,
+      "p": 0.1226,
+      "sig": false,
+      "direction": "longer_stay (MORE SEVERE)",
+      "crs_weight_raw": 0.2721
+    },
+    "dev_sodium": {
+      "HR": 0.7223,
+      "CI_lo": 0.5994,
+      "CI_hi": 0.8705,
+      "p": 0.0006,
+      "sig": true,
+      "direction": "longer_stay (MORE SEVERE)",
+      "crs_weight_raw": 0.2777
+    },
+    "dev_hemoglobin": {
+      "HR": 0.7007,
+      "CI_lo": 0.6461,
+      "CI_hi": 0.76,
+      "p": 0.0,
+      "sig": true,
+      "direction": "longer_stay (MORE SEVERE)",
+      "crs_weight_raw": 0.2993
+    },
+    "dev_hba1c": {
+      "HR": 1.0269,
+      "CI_lo": 0.9227,
+      "CI_hi": 1.143,
+      "p": 0.6267,
+      "sig": false,
+      "direction": "shorter_stay (less severe)",
+      "crs_weight_raw": 0.0
+    },
+    "dev_glucose": {
+      "HR": 0.854,
+      "CI_lo": 0.7829,
+      "CI_hi": 0.9315,
+      "p": 0.0004,
+      "sig": true,
+      "direction": "longer_stay (MORE SEVERE)",
+      "crs_weight_raw": 0.146
+    },
+    "dev_albumin": {
+      "HR": 0.6105,
+      "CI_lo": 0.549,
+      "CI_hi": 0.679,
+      "p": 0.0,
+      "sig": true,
+      "direction": "longer_stay (MORE SEVERE)",
+      "crs_weight_raw": 0.3895
+    },
+    "has_diabetes": {
+      "HR": 0.9743,
+      "CI_lo": 0.9358,
+      "CI_hi": 1.0144,
+      "p": 0.2063,
+      "sig": false,
+      "direction": "longer_stay (MORE SEVERE)",
+      "crs_weight_raw": 0.0257
+    },
+    "has_hypertension": {
+      "HR": 1.0663,
+      "CI_lo": 1.014,
+      "CI_hi": 1.1214,
+      "p": 0.0123,
+      "sig": true,
+      "direction": "shorter_stay (less severe)",
+      "crs_weight_raw": 0.0
+    },
+    "has_ckd": {
+      "HR": 0.9863,
+      "CI_lo": 0.9451,
+      "CI_hi": 1.0293,
+      "p": 0.5265,
+      "sig": false,
+      "direction": "longer_stay (MORE SEVERE)",
+      "crs_weight_raw": 0.0137
+    },
+    "is_anemic": {
+      "HR": 0.855,
+      "CI_lo": 0.821,
+      "CI_hi": 0.8905,
+      "p": 0.0,
+      "sig": true,
+      "direction": "longer_stay (MORE SEVERE)",
+      "crs_weight_raw": 0.145
+    },
+    "egfr_stage": {
+      "HR": 0.9845,
+      "CI_lo": 0.9715,
+      "CI_hi": 0.9977,
+      "p": 0.0216,
+      "sig": true,
+      "direction": "longer_stay (MORE SEVERE)",
+      "crs_weight_raw": 0.0155
+    },
+    "total_disease_count": {
+      "HR": 1.0035,
+      "CI_lo": 0.9987,
+      "CI_hi": 1.0084,
+      "p": 0.1493,
+      "sig": false,
+      "direction": "shorter_stay (less severe)",
+      "crs_weight_raw": 0.0
+    },
+    "on_dialysis": {
+      "HR": 0.7074,
+      "CI_lo": 0.6332,
+      "CI_hi": 0.7903,
+      "p": 0.0,
+      "sig": true,
+      "direction": "longer_stay (MORE SEVERE)",
+      "crs_weight_raw": 0.2926
+    },
+    "on_insulin": {
+      "HR": 0.7469,
+      "CI_lo": 0.7139,
+      "CI_hi": 0.7813,
+      "p": 0.0,
+      "sig": true,
+      "direction": "longer_stay (MORE SEVERE)",
+      "crs_weight_raw": 0.2531
+    },
+    "on_anticoagulant": {
+      "HR": 0.5059,
+      "CI_lo": 0.4679,
+      "CI_hi": 0.547,
+      "p": 0.0,
+      "sig": true,
+      "direction": "longer_stay (MORE SEVERE)",
+      "crs_weight_raw": 0.4941
+    },
+    "on_ace_arb": {
+      "HR": 1.061,
+      "CI_lo": 1.0171,
+      "CI_hi": 1.1068,
+      "p": 0.006,
+      "sig": true,
+      "direction": "shorter_stay (less severe)",
+      "crs_weight_raw": 0.0
+    },
+    "on_beta_blocker": {
+      "HR": 0.8826,
+      "CI_lo": 0.8438,
+      "CI_hi": 0.9232,
+      "p": 0.0,
+      "sig": true,
+      "direction": "longer_stay (MORE SEVERE)",
+      "crs_weight_raw": 0.1174
+    },
+    "on_diuretic": {
+      "HR": 0.7287,
+      "CI_lo": 0.6985,
+      "CI_hi": 0.7602,
+      "p": 0.0,
+      "sig": true,
+      "direction": "longer_stay (MORE SEVERE)",
+      "crs_weight_raw": 0.2713
+    },
+    "polypharmacy_norm": {
+      "HR": 0.2116,
+      "CI_lo": 0.1585,
+      "CI_hi": 0.2825,
+      "p": 0.0,
+      "sig": true,
+      "direction": "longer_stay (MORE SEVERE)",
+      "crs_weight_raw": 0.7884
+    }
+  }
+}

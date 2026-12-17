@@ -1,0 +1,13 @@
+{
+  "formula": "CRS = 0.714 x S_NEWS2 + 0.286 x S_CKM",
+  "alpha_news2": 0.714,
+  "beta_ckm": 0.286,
+  "threshold": 39.3,
+  "threshold_method": "Youden Index, ROC on hospital_expire_flag, 80/20 split",
+  "test_auc": 0.9047,
+  "test_sensitivity": 0.8111,
+  "test_specificity": 0.8486,
+  "n_critical": 2361,
+  "n_stable": 7639,
+  "pct_critical": 23.6
+}

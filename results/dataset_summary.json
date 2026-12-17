@@ -1,0 +1,14 @@
+{
+  "num_patients": 58502,
+  "total_visits": 263247,
+  "train": 39001,
+  "val": 9750,
+  "test": 9751,
+  "diag_vocab_size": 9159,
+  "proc_vocab_size": 3193,
+  "med_vocab_size": 61,
+  "avg_visits": 4.5,
+  "avg_diag_per_visit": 14.83,
+  "avg_proc_per_visit": 1.6,
+  "avg_med_per_visit": 7.51
+}

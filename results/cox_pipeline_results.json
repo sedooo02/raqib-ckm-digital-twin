@@ -1,0 +1,250 @@
+{
+  "cohort_stats": {
+    "n_patients": 38229,
+    "n_deaths": 5700,
+    "mortality_pct": 14.91
+  },
+  "comorbidity_decisions": {
+    "has_diabetes": {
+      "feature": "has_diabetes",
+      "univariate": {
+        "HR": 0.939,
+        "CI_lo": 0.9019,
+        "CI_hi": 0.9775,
+        "p": 0.0022
+      },
+      "adjusted": {
+        "HR": 0.9259,
+        "CI_lo": 0.8889,
+        "CI_hi": 0.9644,
+        "p": 0.0002
+      },
+      "keep": true,
+      "HR_used": null,
+      "weight_raw": 1,
+      "source": "Literature-cited \u2014 Charlson Comorbidity Index (Quan et al. 2011)",
+      "significant": false,
+      "note": "ICU survival paradox observed. Cox HR not used. CCI weights applied."
+    },
+    "has_hypertension": {
+      "feature": "has_hypertension",
+      "univariate": {
+        "HR": 0.8495,
+        "CI_lo": 0.8096,
+        "CI_hi": 0.8914,
+        "p": 0.0
+      },
+      "adjusted": {
+        "HR": 0.852,
+        "CI_lo": 0.8106,
+        "CI_hi": 0.8956,
+        "p": 0.0
+      },
+      "keep": true,
+      "HR_used": null,
+      "weight_raw": 1,
+      "source": "Literature-cited \u2014 Charlson Comorbidity Index (Quan et al. 2011)",
+      "significant": false,
+      "note": "ICU survival paradox observed. Cox HR not used. CCI weights applied."
+    },
+    "has_ckd": {
+      "feature": "has_ckd",
+      "univariate": {
+        "HR": 1.0622,
+        "CI_lo": 1.0196,
+        "CI_hi": 1.1067,
+        "p": 0.0039
+      },
+      "adjusted": {
+        "HR": 1.0634,
+        "CI_lo": 1.0189,
+        "CI_hi": 1.1099,
+        "p": 0.0049
+      },
+      "keep": true,
+      "HR_used": 1.0634,
+      "weight_raw": 0.0633999999999999,
+      "source": "Data-derived (MIMIC-IV Cox)",
+      "significant": true
+    },
+    "is_anemic": {
+      "feature": "is_anemic",
+      "univariate": {
+        "HR": 0.8434,
+        "CI_lo": 0.8074,
+        "CI_hi": 0.8809,
+        "p": 0.0
+      },
+      "adjusted": {
+        "HR": 0.8377,
+        "CI_lo": 0.8016,
+        "CI_hi": 0.8755,
+        "p": 0.0
+      },
+      "keep": false,
+      "HR_used": 0.8377,
+      "weight_raw": 0,
+      "source": "REMOVED",
+      "significant": true,
+      "note": "HR <= 1.0 (protective or null in this cohort)"
+    },
+    "egfr_stage": {
+      "keep": true,
+      "weight_raw": 0.5,
+      "source": "Literature-cited \u2014 KDIGO CKD staging (2012 guidelines) + dialysis Cox HR as anchor for Stage 5",
+      "HR_used": null
+    },
+    "total_disease_count": {
+      "keep": false,
+      "source": "REMOVED \u2014 not in pulled data"
+    }
+  },
+  "treatment_decisions": {
+    "on_dialysis": {
+      "feature": "on_dialysis",
+      "univariate": {
+        "HR": 1.106,
+        "CI_lo": 1.0263,
+        "CI_hi": 1.192,
+        "p": 0.0083
+      },
+      "adjusted": {
+        "HR": 1.08,
+        "CI_lo": 1.0022,
+        "CI_hi": 1.1639,
+        "p": 0.0437
+      },
+      "keep": true,
+      "HR_used": 1.08,
+      "weight_raw": 0.08000000000000007,
+      "source": "Data-derived (MIMIC-IV Cox)",
+      "significant": true
+    },
+    "on_insulin": {
+      "feature": "on_insulin",
+      "univariate": {
+        "HR": 0.8039,
+        "CI_lo": 0.7667,
+        "CI_hi": 0.8428,
+        "p": 0.0
+      },
+      "adjusted": {
+        "HR": 0.8529,
+        "CI_lo": 0.8133,
+        "CI_hi": 0.8944,
+        "p": 0.0
+      },
+      "keep": false,
+      "HR_used": 0.8529,
+      "weight_raw": 0,
+      "source": "REMOVED",
+      "significant": true,
+      "note": "HR <= 1.0 (protective or null in this cohort)"
+    },
+    "on_anticoagulant": {
+      "feature": "on_anticoagulant",
+      "univariate": {
+        "HR": 0.5367,
+        "CI_lo": 0.4924,
+        "CI_hi": 0.585,
+        "p": 0.0
+      },
+      "adjusted": {
+        "HR": 0.5496,
+        "CI_lo": 0.5036,
+        "CI_hi": 0.5998,
+        "p": 0.0
+      },
+      "keep": false,
+      "HR_used": 0.5496,
+      "weight_raw": 0,
+      "source": "REMOVED",
+      "significant": true,
+      "note": "HR <= 1.0 (protective or null in this cohort)"
+    },
+    "on_ace_arb": {
+      "feature": "on_ace_arb",
+      "univariate": {
+        "HR": 0.6188,
+        "CI_lo": 0.5901,
+        "CI_hi": 0.6489,
+        "p": 0.0
+      },
+      "adjusted": {
+        "HR": 0.652,
+        "CI_lo": 0.6213,
+        "CI_hi": 0.6843,
+        "p": 0.0
+      },
+      "keep": false,
+      "HR_used": 0.652,
+      "weight_raw": 0,
+      "source": "REMOVED",
+      "significant": true,
+      "note": "HR <= 1.0 (protective or null in this cohort)"
+    },
+    "on_beta_blocker": {
+      "feature": "on_beta_blocker",
+      "univariate": {
+        "HR": 0.6501,
+        "CI_lo": 0.6228,
+        "CI_hi": 0.6786,
+        "p": 0.0
+      },
+      "adjusted": {
+        "HR": 0.7003,
+        "CI_lo": 0.6706,
+        "CI_hi": 0.7314,
+        "p": 0.0
+      },
+      "keep": false,
+      "HR_used": 0.7003,
+      "weight_raw": 0,
+      "source": "REMOVED",
+      "significant": true,
+      "note": "HR <= 1.0 (protective or null in this cohort)"
+    },
+    "on_diuretic": {
+      "feature": "on_diuretic",
+      "univariate": {
+        "HR": 0.8212,
+        "CI_lo": 0.7857,
+        "CI_hi": 0.8583,
+        "p": 0.0
+      },
+      "adjusted": {
+        "HR": 0.8728,
+        "CI_lo": 0.8348,
+        "CI_hi": 0.9124,
+        "p": 0.0
+      },
+      "keep": false,
+      "HR_used": 0.8728,
+      "weight_raw": 0,
+      "source": "REMOVED",
+      "significant": true,
+      "note": "HR <= 1.0 (protective or null in this cohort)"
+    },
+    "polypharmacy_count_norm": {
+      "feature": "polypharmacy_count_norm",
+      "univariate": {
+        "HR": 0.9919,
+        "CI_lo": 0.7236,
+        "CI_hi": 1.3597,
+        "p": 0.9599
+      },
+      "adjusted": {
+        "HR": 1.995,
+        "CI_lo": 1.4992,
+        "CI_hi": 2.6548,
+        "p": 0.0
+      },
+      "keep": true,
+      "HR_used": 1.995,
+      "weight_raw": 0.9950000000000001,
+      "source": "Data-derived (MIMIC-IV Cox)",
+      "significant": true
+    }
+  },
+  "lab_weights": "equal_1_over_9"
+}

@@ -1,0 +1,24 @@
+{
+  "formula": "CRS = 71.4% x S_NEWS2 + 28.6% x S_CKM",
+  "alpha_news2_pct": 71.4,
+  "beta_ckm_pct": 28.6,
+  "cox_results": {
+    "S_NEWS2": {
+      "HR": 0.9848,
+      "CI_lo": 0.9831,
+      "CI_hi": 0.9865,
+      "p": 0.0,
+      "raw_w": 0.0152
+    },
+    "S_CKM": {
+      "HR": 0.9939,
+      "CI_lo": 0.9922,
+      "CI_hi": 0.9957,
+      "p": 0.0,
+      "raw_w": 0.0061
+    }
+  },
+  "n_survivors": 8650,
+  "source_news2": "Royal College of Physicians, NEWS2 Technical Report, 2017",
+  "source_ckm": "Ndumele et al., JACC 2023, DOI:10.1016/j.jacc.2023.09.010"
+}
